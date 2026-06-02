@@ -1,0 +1,3 @@
+Explain speculative decoding in one paragraph.
+Write a Python function that checks whether a string is a palindrome.
+Why might sparse representations be easier to predict than dense hidden states?
